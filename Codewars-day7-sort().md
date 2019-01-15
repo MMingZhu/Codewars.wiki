@@ -10,7 +10,11 @@ minMax([2334454,5])   == [5, 2334454]
 minMax([1])           == [1, 1]
 
 
+
 function minMax(arr){
+
   let s=arr.sort((a,b)=>a-b)
+
   return [s[0],s[s.length-1]]; // fix me!
+
 }
