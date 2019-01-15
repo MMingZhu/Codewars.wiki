@@ -7,17 +7,26 @@ The input string will only consist of lower case letters and/or spaces.
 找出字符串中的元音有几个？
 
 function getCount(str) {
+
   str = str.toLowerCase(); 
+
   var vowelsCount = 0;
+
   var vowels = ['a', 'e', 'i', 'o', 'u']; 
+
   for(let i = 0;i<str.length; i++) {
+
     vowels.forEach((v) => {
+
       if(str[i] === v) {
+
         vowelsCount++; 
+
       }
     })
   }
-  return vowelsCount;
+  
+return vowelsCount;
 }
 
 forEach() 方法用于调用数组的每个元素，并将元素传递给回调函数。
